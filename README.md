@@ -129,9 +129,7 @@ I write rigorous deep dives on distributed consistency, production reliability, 
 
 | Essay | Subject & Architectural Takeaway |
 |:---|:---|
-| 🌐 [**Distributed Consistency: Beyond the CAP Theorem**](https://blogs.ashokmurugan.com/distributed-consistency-beyond-cap) | Why CAP is often misapplied in practice and how to evaluate latency vs. consistency under PACELC. |
 | 🤖 [**LLMOps: The New Infrastructure Frontier**](https://blogs.ashokmurugan.com/llmops-the-new-infrastructure-frontier) | Transitioning generative AI from exploratory prototypes to dependable enterprise systems. |
-| 🛡️ [**Zero Trust Architecture Deep Dive**](https://blogs.ashokmurugan.com/zero-trust-architecture-deep-dive) | Identity-centric security, mTLS boundaries, and eliminating perimeter-based assumptions. |
 | 📈 [**System Design: Scaling to 100 Million Users**](https://blogs.ashokmurugan.com/system-design-scaling-to-100-million) | Database sharding patterns, multi-tier cache topologies, and async boundary decoupling. |
 | 💡 [**Most AI Startups Are Replaceable. Here’s the Pattern**](https://blogs.ashokmurugan.com/most-ai-startups-are-replaceable) | Why distribution, workflow stickiness, and proprietary data loops are the only sustainable moats. |
 
